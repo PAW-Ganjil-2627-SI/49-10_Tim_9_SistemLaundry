@@ -43,3 +43,5 @@ Endpoint `/api/mesins` menggunakan sesi login yang sama. Admin dan pekerja bisa 
 
 - Jalankan `php artisan test` untuk menguji autentikasi, CRUD, dan pembatasan akses.
 - Siapkan panduan, skill, dan konfigurasi Laravel Boost dengan `php artisan boost:install` di lingkungan lokal.
+
+Foto [Laundromat di Arlington, Massachusetts](https://commons.wikimedia.org/wiki/File:Laundromat_-_Arlington,_MA.jpg).
