@@ -17,14 +17,3 @@ Jalankan aplikasi Laravel dari root repositori. Dashboard menghubungkan modul Se
 | Admin | `admin@laundry.test` |
 | Pekerja | `pekerja@laundry.test` |
 | Customer | `customer@laundry.test` |
-
-Form **Daftar** membuat akun customer dan menyimpan data kontaknya di modul Pelanggan. Buat akun staf dengan `php artisan laundry:buat-akun-staf pekerja@example.com` atau tambahkan `--role=admin` untuk administrator. Perintah meminta kata sandi tanpa menampilkannya.
-
-Untuk database root yang sudah dipakai, pertahankan pengaturan koneksinya dan jalankan `php artisan migrate` setelah mencadangkan data. Data lama tetap bisa dibuka. Lengkapi jenis paket, estimasi, jenis mesin, kapasitas, dan status lewat formulir edit saat informasinya tersedia. Data yang tersimpan di database proyek mandiri `customer/` atau `mesin/` perlu diimpor terpisah.
-
-Endpoint `/api/mesins` menggunakan sesi login yang sama. Admin dan pekerja bisa membaca. Admin bisa menulis dengan token CSRF dari sesi. Klien API dapat mengirim `jenis_mesin`, `kapasitas_kg`, dan `status_operasional`. Ketiga kolom tambahan ini opsional untuk klien API.
-
-## Pengembangan
-
-- Jalankan `php artisan test` untuk menguji autentikasi, CRUD, dan pembatasan akses.
-- Siapkan panduan, skill, dan konfigurasi Laravel Boost dengan `php artisan boost:install` di lingkungan lokal.
