@@ -12,21 +12,6 @@ Jalankan aplikasi Laravel dari root repositori. Dashboard menghubungkan modul Se
 | Pekerja | Lihat | Lihat, tambah, ubah | Lihat |
 | Customer | Lihat | Data kontak sendiri di dashboard | — |
 
-## Menjalankan aplikasi
-
-Gunakan PHP 8.3 atau lebih baru, Composer, dan ekstensi PDO SQLite.
-
-```bash
-composer install
-cp .env.example .env
-php artisan key:generate
-touch database/database.sqlite
-php artisan migrate --seed
-php artisan serve
-```
-
-Buka http://localhost:8000. Pada lingkungan `local`, seeder menambahkan data contoh dan tiga akun demo dengan kata sandi `password123`.
-
 | Peran | Email |
 | --- | --- |
 | Admin | `admin@laundry.test` |
