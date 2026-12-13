@@ -37,3 +37,6 @@ Route::middleware('auth')->group(function () {
         Route::resource('service', ServiceController::class)->only(['index', 'show']);
     });
 });
+    Route::get('/api/services', function () {
+    return \App\Models\Service::all();
+});
