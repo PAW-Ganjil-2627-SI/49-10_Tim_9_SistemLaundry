@@ -14,3 +14,5 @@ Route::middleware(['web', 'auth'])->group(function () {
         ->names('api.mesins')
         ->middleware('role:admin');
 });
+
+// endpoint /api/services
